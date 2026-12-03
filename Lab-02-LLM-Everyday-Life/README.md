@@ -1,3 +1,4 @@
+(Group 8)
 # TillThen: know what you can spend today
 
 A product concept for students who lose track of small daily expenses.
