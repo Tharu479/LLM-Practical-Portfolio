@@ -134,6 +134,18 @@ What are the admission requirements?
 ```
 
 The agent retrieves relevant information from the university handbook and generates an answer using the retrieved context.
+## Google Calendar Setup
+
+- Enabled the Google Calendar API in Google Cloud.
+- Configured a Google OAuth desktop client and saved its credentials as `credentials.json`.
+- Installed the Google Calendar Python libraries in the `agent_env` virtual environment.
+- Ran `quickstart.py` and completed Google sign-in and authorization.
+- Retrieved upcoming events. The script reported: **No upcoming events found.**
+
+
+
+
+
 
 ---
 
